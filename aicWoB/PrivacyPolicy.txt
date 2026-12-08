@@ -1,0 +1,42 @@
+Privacy Policy for aicWoB
+
+Effective Date: December 8, 2026
+Developer: aiv.apps
+
+Thank you for using aicWoB.
+
+Your privacy is critically important to us.
+This policy explains what information aicWoB does and does not handle.
+
+1. Overview
+
+aicWoB ("we," "our," or "the app") is a watch-only crypto address book built with strict privacy in mind. We do not collect, store, track, sell, or share any personal data. We have no servers, no user accounts, no analytics, no crash-reporting SDKs, and no advertising libraries.
+
+2. Data Stored on Your Device
+
+All addresses, labels, folder names, and custom RPC endpoint configurations you enter are stored locally on your device.
+• We have zero access to your saved addresses or balances.
+• Uninstalling the app or clearing its app data permanently deletes this local information unless you manually export a backup.
+
+3. Permissions and System APIs
+
+aicWoB requests only two Android system permissions: INTERNET and CAMERA.
+• INTERNET (Custom RPC Balance Sync & Provider Test): Used strictly when you press SYNC (to fetch public blockchain balances for your saved addresses) or TEST (to verify that an RPC endpoint responds using a standard dummy request for a well-known public address). All requests go directly from your device to the RPC URLs you configured. If you never press SYNC or TEST, the app never uses the network.
+• CAMERA (On-Device QR Scanning): Requested only when you open the QR scanner to read a crypto address. Camera frames are processed 100% locally on your device in real time using an embedded barcode scanning library (Google ML Kit). We never record video, save camera photos, or transmit camera data off your device. (You can also decline camera permission and still paste, type, or load QR codes from image files.)
+• File Import & Export: JSON backups and QR images are imported and exported solely through Android's native Storage Access Framework (system file picker). The app only accesses the exact file you explicitly select and has no broad access to your device's file system.
+
+4. Third-Party Services
+
+Aside from the custom RPC providers you manually configure, aicWoB communicates with no external servers or third-party analytics/ad SDKs. QR scanning runs entirely offline on your device.
+
+5. Children’s Privacy
+
+aicWoB does not knowingly collect any data from anyone, including children under the age of 13.
+
+6. Changes to This Policy
+
+If future updates ever change how the app handles data or permissions, we will update this Privacy Policy before releasing the update.
+
+7. Contact
+
+If you have any questions about this Privacy Policy, you can contact the developer at: g.dev/igormsc
